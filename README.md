@@ -2,6 +2,10 @@
 
 An AI-powered tool for structuring unstructured clinical notes into standardized formats. Perfect for healthcare professionals, clinics, and medical documentation.
 
+## Screenshot
+
+![MedicalNote](MedicalNote.png)
+
 ## Features
 
 - **Symptoms Extraction**: Identifies patient symptoms from notes
